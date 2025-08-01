@@ -1,0 +1,20 @@
+body{
+    background-color: wheat;
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+main{
+    text-align: center;
+    font-size: xx-large;
+    font-weight: bolder;
+}
+button{
+    display: inline-block;
+    width: 100px;
+    padding: 10px;
+    font-weight: bolder;
+    font-size: small;
+    border-radius: 7px;
+    color: white;
+}
